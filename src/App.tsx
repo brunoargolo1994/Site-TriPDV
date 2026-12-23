@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Segments from './components/Segments';
@@ -20,6 +21,7 @@ export default function App() {
         <FAQ />
       </main>
       <FooterCTA />
+      <Analytics />
     </div>
   );
 }
