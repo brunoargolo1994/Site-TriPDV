@@ -76,6 +76,11 @@ export default function FooterCTA() {
                   </a>
                 </li>
                 <li>
+                  <a href="#diferenciais" className="transition-colors hover:text-[#38BDF8]">
+                    Diferenciais
+                  </a>
+                </li>
+                <li>
                   <a href="#segmentos" className="transition-colors hover:text-[#38BDF8]">
                     Segmentos
                   </a>

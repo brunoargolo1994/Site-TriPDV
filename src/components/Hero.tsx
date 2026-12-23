@@ -48,8 +48,9 @@ export default function Hero() {
             </h1>
 
             <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-slate-300 sm:text-lg lg:mx-0">
-              Controle frente de caixa, estoque, vendas e financeiro em um só lugar. Feito para
-              mercadinhos, padarias, açougues e varejo em geral.
+              Frente de caixa com leitor de código de barras, Pix direto na sua conta, emissão de
+              NFC-e, importação de XML, estoque inteligente, CRM de retenção e Dashboard em tempo
+              real — tudo em um só lugar.
             </p>
 
             {/* Primary & Secondary CTAs */}
@@ -74,7 +75,7 @@ export default function Hero() {
             </div>
 
             {/* Trust bullets */}
-            <div className="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-2.5 text-xs font-medium text-slate-400 sm:text-sm lg:justify-start">
+            <div className="mt-8 flex flex-wrap items-center justify-center gap-x-5 gap-y-2.5 text-xs font-medium text-slate-400 sm:text-sm lg:justify-start">
               <span className="inline-flex items-center gap-1.5">
                 <CheckCircle2 className="h-4 w-4 text-[#0EA5E9]" />
                 100% em nuvem
@@ -85,7 +86,15 @@ export default function Hero() {
               </span>
               <span className="inline-flex items-center gap-1.5">
                 <CheckCircle2 className="h-4 w-4 text-[#0EA5E9]" />
-                Suporte humano real
+                Emissão de NFC-e e XML
+              </span>
+              <span className="inline-flex items-center gap-1.5">
+                <CheckCircle2 className="h-4 w-4 text-[#0EA5E9]" />
+                Pix próprio na sua conta
+              </span>
+              <span className="inline-flex items-center gap-1.5">
+                <CheckCircle2 className="h-4 w-4 text-[#0EA5E9]" />
+                Suporte humano via WhatsApp
               </span>
             </div>
           </div>
@@ -146,10 +155,10 @@ export default function Hero() {
                   <div className="mb-4 flex items-center gap-2.5 rounded-xl border border-slate-200 bg-[#F8FAFC] px-3.5 py-2.5">
                     <Barcode className="h-5 w-5 shrink-0 text-[#0EA5E9]" />
                     <span className="truncate text-xs font-medium text-slate-500 sm:text-sm">
-                      Passe o leitor ou busque pelo nome do produto...
+                      Bipe o produto ou digite 5*código...
                     </span>
-                    <span className="ml-auto hidden rounded-md bg-slate-200/80 px-2 py-0.5 text-[10px] font-bold text-slate-600 sm:inline-block">
-                      F2
+                    <span className="ml-auto hidden rounded-md border border-emerald-200 bg-emerald-50 px-2 py-0.5 text-[10px] font-bold text-emerald-700 sm:inline-block">
+                      Leitor ativo
                     </span>
                   </div>
 

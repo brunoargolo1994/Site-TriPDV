@@ -5,27 +5,37 @@ const faqs = [
   {
     question: 'Como funciona o teste grátis?',
     answer:
-      'Você cria sua conta em poucos instantes e testa o TriPDV gratuitamente por 7 dias com acesso real ao sistema — sem precisar cadastrar cartão de crédito. Ao final do período, você escolhe o plano que melhor atende ao seu comércio.',
+      'Você cria sua conta em menos de 1 minuto e testa o TriPDV gratuitamente por 7 dias com acesso real ao sistema — sem precisar cadastrar cartão de crédito. Ao final do período, você escolhe o plano que melhor atende ao seu comércio.',
   },
   {
-    question: 'Preciso instalar algum programa pesado no computador?',
+    question: 'O TriPDV emite Cupom Fiscal (NFC-e) e importa XML de compras?',
     answer:
-      'Não! O TriPDV funciona direto no navegador, 100% em nuvem. Basta um computador, notebook ou tablet com acesso à internet para operar o caixa e acompanhar suas vendas de qualquer lugar, sem instalações demoradas ou servidores locais.',
+      'Sim! Nos planos Profissional e Premium você emite NFC-e (Modelo 65) pela integração Focus NFe usando a conta da sua empresa, com consulta automática de CNPJ e CEP, impressão do DANFE térmico (58mm ou 80mm) com QR Code e destaque dos impostos da Lei 12.741/2012 (IBPT). Também é possível importar o XML da NF-e de compras para cadastrar/atualizar estoque, custo médio, fornecedores e contas a pagar automaticamente.',
+  },
+  {
+    question: 'O dinheiro das vendas no Pix cai direto na minha conta?',
+    answer:
+      'Sim, 100% direto na conta bancária do seu estabelecimento, sem taxas extras do TriPDV. Você pode configurar sua chave Pix de qualquer banco (BR Code dinâmico por valor da venda) ou conectar sua conta Mercado Pago (OAuth) para confirmação automática de pagamento direto na tela do caixa.',
   },
   {
     question: 'Funciona com leitor de código de barras e impressora térmica?',
     answer:
-      'Sim! O TriPDV é compatível com leitores de código de barras USB/Bluetooth (padrão teclado) e impressoras térmicas não fiscais de 58mm ou 80mm configuradas no seu computador, agilizando o atendimento no balcão.',
+      'Sim! O TriPDV reconhece qualquer leitor de código de barras USB ou Bluetooth (modo teclado) com lançamento direto no carrinho, bip sonoro e atalho de multiplicação (ex.: 5*código). Para impressão, funciona com impressoras térmicas de 58mm e 80mm tanto via QZ Tray (impressão silenciosa automática) quanto pelo navegador.',
   },
   {
-    question: 'Vocês ajudam na implantação e no cadastro inicial?',
+    question: 'Como funciona o CRM de retenção e o controle da equipe?',
     answer:
-      'Com certeza. Além do suporte próximo para tirar dúvidas no dia a dia, oferecemos planos de implantação orientada (Básica e Profissional) para apoiar você na configuração inicial, cadastro de produtos e treinamento da equipe.',
+      'O CRM analisa automaticamente suas vendas para identificar clientes VIPs (top 20% do faturamento ou recorrentes) e sinalizar quem está há mais de 30 ou 60 dias sem comprar, permitindo enviar mensagens pelo WhatsApp com modelos prontos e histórico de contatos. Já no controle de equipe, você separa acessos de Administrador e Operacional e define uma Senha Gerencial (PIN) para autorizar descontos e estornos.',
   },
   {
-    question: 'Posso cancelar quando quiser?',
+    question: 'Preciso instalar algum programa pesado no computador?',
     answer:
-      'Sim, sem letras miúdas e sem fidelidade obrigatória nos planos mensais. Você tem total liberdade para fazer upgrade, downgrade ou cancelar sua assinatura quando achar melhor.',
+      'Não! O TriPDV funciona direto no navegador, 100% em nuvem, e também conta com suporte para uso em computador desktop. Basta internet para operar o caixa e acompanhar o Dashboard em tempo real de qualquer lugar.',
+  },
+  {
+    question: 'Vocês ajudam na implantação e posso cancelar quando quiser?',
+    answer:
+      'Sim! Oferecemos suporte próximo pelo WhatsApp (11) 91355-7133 e planos opcionais de implantação orientada para configurar produtos e treinar sua equipe. Não há fidelidade obrigatória nos planos mensais — você tem total liberdade para fazer upgrade ou cancelar quando quiser.',
   },
 ];
 

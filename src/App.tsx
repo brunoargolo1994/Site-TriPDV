@@ -2,6 +2,7 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Segments from './components/Segments';
 import Features from './components/Features';
+import PlatformHighlights from './components/PlatformHighlights';
 import Pricing from './components/Pricing';
 import FAQ from './components/FAQ';
 import FooterCTA from './components/FooterCTA';
@@ -14,6 +15,7 @@ export default function App() {
         <Hero />
         <Segments />
         <Features />
+        <PlatformHighlights />
         <Pricing />
         <FAQ />
       </main>

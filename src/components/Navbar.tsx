@@ -5,6 +5,7 @@ import logoTriPDV from '../assets/logo-tripdv.png';
 
 const navLinks = [
   { label: 'Funcionalidades', href: '#funcionalidades' },
+  { label: 'Diferenciais', href: '#diferenciais' },
   { label: 'Segmentos', href: '#segmentos' },
   { label: 'Planos', href: '#planos' },
   { label: 'Dúvidas', href: '#duvidas' },
