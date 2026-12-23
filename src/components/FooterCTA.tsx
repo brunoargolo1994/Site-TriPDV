@@ -1,5 +1,11 @@
 import { ArrowRight, Mail, MessageCircle } from 'lucide-react';
-import { APP_LOGIN_URL, APP_SIGNUP_URL, CONTACT_EMAIL, WHATSAPP_URL } from '../config';
+import {
+  APP_LOGIN_URL,
+  APP_SIGNUP_URL,
+  CONTACT_EMAIL,
+  WHATSAPP_DISPLAY,
+  WHATSAPP_URL,
+} from '../config';
 import { BrandLogo } from './Navbar';
 
 export default function FooterCTA() {
@@ -113,7 +119,7 @@ export default function FooterCTA() {
                     className="inline-flex items-center gap-2.5 transition-colors hover:text-[#38BDF8]"
                   >
                     <MessageCircle className="h-4 w-4 text-[#0EA5E9]" />
-                    Atendimento via WhatsApp
+                    WhatsApp: {WHATSAPP_DISPLAY}
                   </a>
                 </li>
               </ul>
